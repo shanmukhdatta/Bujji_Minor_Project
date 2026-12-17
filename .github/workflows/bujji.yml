@@ -1,5 +1,7 @@
 name: Build BUJJI APK
-on: push
+on:
+  push:
+    branches: [build-bujji-apk]
 permissions:
   contents: read
 jobs:
