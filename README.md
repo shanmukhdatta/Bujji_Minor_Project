@@ -10,11 +10,11 @@ BUJJI is a modern, elderly-friendly Android healthcare companion built with **Ko
 
 ## Download & Install the Android App (APK)
 
-### Option 1: Download Directly from This Repository
+### Option 1: Direct One-Click Download from This Repository
 1. Click the APK link below:
-   👉 **[Download BUJJI Android App (`app-debug.apk`)](./.build-outputs/app-debug.apk)**
-2. On the GitHub file page, click **View raw** (or the **Download** icon) to download `app-debug.apk` to your Android phone.
-3. Open the downloaded `.apk` file on your Android device (allow **Install from unknown sources** when prompted) and launch **BUJJI**.
+   👉 **[Download BUJJI Android App (`app-debug.apk`)](./.build-outputs/app-debug.apk?raw=true)**
+2. The `.apk` file will download directly to your phone or computer.
+3. Open `app-debug.apk` on your Android device (allow **Install from unknown sources** when prompted) and launch **BUJJI**.
 
 ### Option 2: Direct One-Click Release Link (Recommended for Sharing)
 If you want people to download the app in a single click directly from the README:
