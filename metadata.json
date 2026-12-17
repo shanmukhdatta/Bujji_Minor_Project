@@ -1,0 +1,6 @@
+{
+  "name": "BUJJI",
+  "description": "BUJJI – Your Personal Care Assistant for elderly activity, room environment, and health monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

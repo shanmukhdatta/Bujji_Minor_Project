@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">BUJJI</string>
+    <string name="app_tagline">Always here for you</string>
+    <string name="prototype_notice">Prototype Simulation • Experimental Sensor Data</string>
+    <string name="sos_button_label">SOS</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_health">Health</string>
+    <string name="nav_bujji">BUJJI</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_settings">Settings</string>
+</resources>
